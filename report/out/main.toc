@@ -1,0 +1,2 @@
+\thispagestyle {fancyplain}
+\babel@toc {russian}{}\relax 

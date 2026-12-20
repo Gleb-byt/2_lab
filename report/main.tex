@@ -1,0 +1,215 @@
+\documentclass[14pt]{extreport}
+
+% Redefine section numbering to plain numbers without chapter prefix
+\renewcommand{\thesection}{\arabic{section}}
+
+\usepackage[normalem]{ulem}
+\usepackage{url}
+\usepackage[ a4paper, includehead, includefoot, mag=1000, headsep=0mm, headheight=0mm, left=25mm, right=15mm, top=20mm, bottom=20mm]{geometry}
+\usepackage[unicode,pdftex]{hyperref}
+\hypersetup{
+    pdfauthor={Беляев Глеб Евгеньевич},
+    pdftitle={РАСЧЕТНО ГРАФИЧЕСКАЯ РАБОТА},
+    pdfsubject={Математический анализ},
+    pdfkeywords={квадратный корень, численные методы, сходимость}
+}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{gost}
+\usepackage{siunitx}
+\usepackage{booktabs}
+
+\renewcommand{\thesection}{\arabic{section}}
+
+\begin{document}
+    \begin{center}
+    \textbf{Министерство науки и высшего образования Российской Федерации}\\[0.2em]
+    \small ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ АВТОНОМНОЕ\\
+    ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ\\[0.2em]
+    \normalsize \textbf{НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ}\\
+    \textbf{УНИВЕРСИТЕТ ИТМО}
+
+    \vspace{1.2cm}
+
+    \textbf{Факультет безопасности информационных технологий}
+
+    \vspace{1.2cm}
+
+    \textbf{Дисциплина:}\\[0.2em]
+    \textbf{<<Математический анализ>>}\\[0.3em]
+    \textbf{ОТЧЁТ ПО РАСЧЕТНО-ГРАФИЧЕСКОЙ РАБОТЕ №1}\\[0.2em]
+    <<Численный расчет трансформатора, исопльзующий интегральные соотношения электромагнитного поля>>
+\end{center}
+
+\vspace{2.2cm}
+
+\noindent\hspace{0.52\textwidth}%
+\begin{minipage}[t]{0.48\textwidth}
+    \raggedright
+    \textbf{Выполнили:}\\
+    студент гр. N3245\\
+    Ковалёв Тимур Андреевич\\[0.4cm]
+    
+
+    \raggedright
+    студент гр. N3252\\
+    Лихацкий Павел Алексеевич\\[0.4cm]
+    
+
+    \raggedright
+    студент гр. К3220\\
+    Беляев Глеб Евгеньевич\\[0.4cm]
+    
+
+    \raggedright
+    \textbf{Вариант: 5}\\
+    \textbf{Проверил: Головачёв Григорий Михайлович}\\[0.4cm]
+    
+
+
+\end{minipage}
+
+\vfill
+
+    \newpage
+
+    \section*{ВВЕДЕНИЕ}
+
+    Расчётно-графическая работа посвящена численному и аналитическому расчёту однофазного трансформатора на основе интегральных соотношений электромагнитного поля, а не готовых инженерных формул с эмпирическими коэффициентами. В ходе работы последовательно вычисляются пять интегралов:
+    \begin{enumerate}
+        \item контурный --- $\displaystyle \oint_{\partial S} \vec{H} \cdot d\vec{l}$ (закон полного тока Ампера);
+        \item поверхностный --- $\displaystyle \Phi_m = \iint_S \vec{B}_m \cdot d\vec{S}$ (магнитный поток через сечение сердечника);
+        \item поверхностный ($\times N_1$) --- $\Psi = N_1 \Phi_m$ (потокосцепление и закон электромагнитной индукции Фарадея);
+        \item объёмный --- $\displaystyle P_{cu} = \rho_{cu} \iiint_{V_{cu}} j^2\,dV$ (потери в меди обмотки);
+        \item объёмный --- $\displaystyle P_{fe} = \iiint_{V_{fe}} (p_h + p_{ec})\,dV$ (потери в стали сердечника).
+    \end{enumerate}
+
+    Каждый интеграл вычисляется двумя способами: аналитически (взятием интеграла в явном виде) и численно (суммированием по расчётной сетке в Python). После этого результаты сравниваются, оценивается расхождение, строится баланс мощностей и определяется КПД трансформатора.
+
+    \newpage
+
+    \section*{ВЫПОЛНЕНИЕ РАСЧЕТА}
+
+    \subsection*{Шаг 1. Исходные данные}
+
+    Исходные параметры трансформатора, геометрии сердечника, материалов, обмотки и расчётных сеток приведены в таблице~\ref{tab:init_data}.
+
+    \begin{table}[htbp]
+        \centering
+        \caption{Исходные данные}
+        \label{tab:init_data}
+        \begin{tabular}{|l|p{9.5cm}|}
+            \hline
+            \textbf{Группа параметров} & \textbf{Значения} \\
+            \hline
+            Электрические параметры & $U_1 = 220\text{ В}$, $f = 50\text{ Гц}$ ($\omega = 2\pi f \approx 314{,}16\text{ рад/с}$), $U_2 = 48\text{ В}$, $N_1 = 1380$, $N_2 = 301$, $I_2 = 3{,}0\text{ А}$ \\
+            \hline
+            Геометрия сердечника и листа & $a = 0{,}030\text{ м}$, $b = 0{,}020\text{ м}$, $l_{fe} = 0{,}120\text{ м}$, $d = 0{,}00035\text{ м}$ \\
+            \hline
+            Материалы & $\rho_{cu} = 1{,}72 \times 10^{-8}\text{ Ом}\cdot\text{м}$, $\rho_{fe} = 2{,}5 \times 10^{-7}\text{ Ом}\cdot\text{м}$, сталь 3413, $w_h = 0{,}020\text{ Дж/м}^3$, $\mu_{\text{eff}} = 1450\mu_0$ ($\mu_0 = 4\pi \times 10^{-7}\text{ Гн/м}$) \\
+            \hline
+            Обмотка и неоднородность & $l = 0{,}140\text{ м}$ (один виток), $j_0 = 2{,}5 \times 10^6\text{ А/м}^2$, $\alpha = 0{,}07$, $\beta = 0{,}04$, $\gamma = 0{,}09$ \\
+            \hline
+            Параметры сетки и seed & $n_x = 55$, $n_y = 40$, $n_r = 35$, $n_\varphi = 32$, $n_z = 18$, $n_{fe} = 28$, $\text{seed} = 561840$ \\
+            \hline
+        \end{tabular}
+    \end{table}
+
+    Вычисляемые базовые величины:
+    \begin{itemize}
+        \item площадь сечения сердечника:
+        \[
+            S_{fe} = a \cdot b = 0{,}030 \cdot 0{,}020 = 6{,}00 \times 10^{-4}\text{ м}^2;
+        \]
+        \item объём сердечника:
+        \[
+            V_{fe} = a \cdot b \cdot l_{fe} = 6{,}00 \times 10^{-4} \cdot 0{,}120 = 7{,}20 \times 10^{-5}\text{ м}^3;
+        \]
+        \item полная длина провода первичной обмотки:
+        \[
+            L = N_1 \cdot l = 1380 \cdot 0{,}140 = 193{,}2\text{ м}.
+        \]
+    \end{itemize}
+
+    Контрольное значение из таблицы вариантов: $R_{\text{расч}} = 0{,}000282\text{ м}$ (используется для проверки расчёта на шаге 8).
+
+    Кривая намагничивания $B(H)$ для стали 3413 представлена в таблице~\ref{tab:bh_curve}.
+
+    \begin{table}[htbp]
+        \centering
+        \caption{Кривая намагничивания $B(H)$ стали 3413}
+        \label{tab:bh_curve}
+        \small
+        \setlength{\tabcolsep}{4pt}
+        \begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|c|c|}
+            \hline
+            $H$, А/м & 50 & 100 & 200 & 300 & 500 & 700 & 1000 & 1500 & 2000 & 3000 & 5000 & 8000 \\
+            \hline
+            $B$, Тл & 0{,}20 & 0{,}50 & 0{,}85 & 1{,}05 & 1{,}25 & 1{,}35 & 1{,}42 & 1{,}48 & 1{,}52 & 1{,}55 & 1{,}57 & 1{,}58 \\
+            \hline
+        \end{tabular}
+    \end{table}
+
+    \subsection*{Шаг 2. Формирование расчётных сеток}
+
+    \begin{enumerate}
+        \item \textbf{Сечение сердечника} $S_{fe} = [0, a] \times [0, b]$: равномерная сетка $n_x \times n_y = 55 \times 40$ узлов (соответственно $54 \times 39$ ячеек) с шагами:
+        \[
+            \Delta x = \frac{a}{n_x - 1} = \frac{0{,}030}{54} \approx 5{,}556 \times 10^{-4}\text{ м}, \qquad \Delta y = \frac{b}{n_y - 1} = \frac{0{,}020}{39} \approx 5{,}128 \times 10^{-4}\text{ м}.
+        \]
+        Площадь одной ячейки:
+        \[
+            \Delta S = \Delta x \cdot \Delta y \approx 2{,}849 \times 10^{-7}\text{ м}^2.
+        \]
+        \item \textbf{Объём меди} $V_{cu}$: цилиндрическая сетка $n_r \times n_\varphi \times n_z = 35 \times 32 \times 18$ по областям $r \in [0, R]$, $\varphi \in [0, 2\pi]$, $z \in [0, L]$ с шагами $\Delta r = R/35$, $\Delta\varphi = 2\pi/32$, $\Delta z = L/18$ и объёмом ячейки $\Delta V_{ijk} = r_i\,\Delta r\,\Delta\varphi\,\Delta z$.
+        \item \textbf{Объём стали} $V_{fe}$: сетка $54 \times 39 \times 28$ ячеек с шагом вдоль средней магнитной линии:
+        \[
+            \Delta z_{fe} = \frac{l_{fe}}{n_{fe}} = \frac{0{,}120}{28} \approx 4{,}286 \times 10^{-3}\text{ м}.
+        \]
+    \end{enumerate}
+
+    \subsection*{Шаг 3. Аналитический расчёт поля $H$ и контурного интеграла}
+
+    По правилу знаков (токи $I_1$ и $I_2$ создают встречные МДС) закон полного тока вдоль средней магнитной линии сердечника имеет вид:
+    \[
+        \oint_{\partial S} \vec{H} \cdot d\vec{l} = N_1 I_1 - N_2 I_2.
+    \]
+    В идеальном приближении $\left(\oint_{\partial S} \vec{H} \cdot d\vec{l} \approx 0\right)$ находим приближённый ток первичной обмотки:
+    \[
+        I_1 \approx \frac{N_2 I_2}{N_1} = \frac{301 \cdot 3{,}0}{1380} = \frac{903{,}0}{1380} \approx 0{,}654348\text{ А}.
+    \]
+    В однородном приближении линии поля направлены по касательной к контуру ($\vec{H} \parallel d\vec{l}$, $\cos\theta = 1$), а модуль поля постоянен ($|\vec{H}| = H = \text{const}$), поэтому:
+    \[
+        \oint_{\partial S} \vec{H} \cdot d\vec{l} = \oint_{\partial S} H \cos 0^\circ \, dl = H \oint_{\partial S} dl = H \cdot l_{fe}.
+    \]
+
+    Рабочую точку индукции $B_{0m}$ находим из условия $U_1 \approx \mathcal{E}_1 = 4{,}44 f N_1 \Phi_m$ (связь $\Phi_m$ и $B_{0m}$ выведена на шаге 4):
+    \[
+        \Phi_m = \frac{U_1}{4{,}44 f N_1} = \frac{220}{4{,}44 \cdot 50 \cdot 1380} = \frac{220}{306\,360} \approx 7{,}181094 \times 10^{-4}\text{ Вб},
+    \]
+    \[
+        B_{0m} = \frac{\Phi_m}{ab\left(1 + \frac{\alpha}{2} + \frac{\beta}{2}\right)} = \frac{7{,}181094 \times 10^{-4}}{6{,}00 \times 10^{-4} \cdot 1{,}055} \approx 1{,}134454\text{ Тл}.
+    \]
+    (Для справки: без учёта неоднородности $B_{0m,\text{uniform}} = \Phi_m / S_{fe} \approx 1{,}196849\text{ Тл}$.)
+
+    Вычисляем напряжённость поля $H$ и контурный интеграл двумя способами:
+    \begin{itemize}
+        \item через эффективную магнитную проницаемость $\mu_{\text{eff}} = 1450\mu_0 \approx 1{,}822124 \times 10^{-3}\text{ Гн/м}$:
+        \begin{align*}
+            H &= \frac{B_{0m}}{\mu_{\text{eff}}} = \frac{1{,}134454}{1{,}822124 \times 10^{-3}} \approx 622{,}60\text{ А/м}, \\
+            \oint_{\partial S} \vec{H} \cdot d\vec{l} &= 622{,}5999 \cdot 0{,}120 \approx 74{,}7120\text{ А};
+        \end{align*}
+        \item по таблице кривой намагничивания стали 3413 (линейная интерполяция между точками $(300;\ 1{,}05)$ и $(500;\ 1{,}25)$):
+        \begin{align*}
+            H &= 300 + \frac{1{,}134454 - 1{,}05}{1{,}25 - 1{,}05}\cdot(500 - 300) \approx 384{,}45\text{ А/м}, \\
+            \oint_{\partial S} \vec{H} \cdot d\vec{l} &= 384{,}4541 \cdot 0{,}120 \approx 46{,}1345\text{ А}.
+        \end{align*}
+
+    \end{itemize}
+
+
+    
+
+\end{document}
