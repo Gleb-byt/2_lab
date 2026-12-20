@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.5)  20 DEC 2026 14:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.5)  21 DEC 2026 02:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1034,26 +1034,26 @@ Package babel Info: 'russian' activates 'russian' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 26.
-LaTeX Font Info:    ... okay on input line 26.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1089,7 +1089,7 @@ LaTeX Font Info:    ... okay on input line 26.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 26.
+Package hyperref Info: Link coloring OFF on input line 29.
 (c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.out) (c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
@@ -1114,50 +1114,178 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 \c@lstlisting=\count395
-LaTeX Info: Redefining \th on input line 26.
+LaTeX Info: Redefining \th on input line 29.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
-Package translations Info: no dictionary file `translations-basic-dictionary-russian.trsl' found. on input line 26.
+Package translations Info: no dictionary file `translations-basic-dictionary-russian.trsl' found. on input line 29.
 
 
 [1
 
 {C:/Users/Gleb/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 82.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 85.
  (C:\Users\Gleb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 82.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 85.
  (C:\Users\Gleb\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+lasy on input line 82.
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 85.
  (C:\Users\Gleb\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 
 [2]
-Overfull \hbox (2.93896pt too wide) in paragraph at lines 103--118
+Overfull \hbox (2.93896pt too wide) in paragraph at lines 106--121
  [][] 
  []
 
 
 
 [3]
-Overfull \hbox (63.11322pt too wide) detected at line 161
+Overfull \hbox (63.11322pt too wide) detected at line 164
 \OT1/cmr/m/n/14.4 ^^A\OML/cmm/m/it/14.4 x \OT1/cmr/m/n/14.4 = [] = [] \OMS/cmsy/m/n/14.4 ^^Y \OT1/cmr/m/n/14.4 5[]556 \OMS/cmsy/m/n/14.4 ^^B \OT1/cmr/m/n/14.4 10[][]\OML/cmm/m/it/14.4 ;  \OT1/cmr/m/n/14.4 ^^A\OML/cmm/m/it/14.4 y \OT1/cmr/m/n/14.4 = [] = [] \OMS/cmsy/m/n/14.4 ^^Y \OT1/cmr/m/n/14.4 5[]128 \OMS/cmsy/m/n/14.4 ^^B \OT1/cmr/m/n/14.4 10[][]\OML/cmm/m/it/14.4 :
  []
 
 
 
 [4]
-Underfull \hbox (badness 1360) in paragraph at lines 199--200
+Underfull \hbox (badness 1360) in paragraph at lines 202--203
 []\T2A/cmr/m/n/14.4 через эф-фек-тив-ную маг-нит-ную про-ни-ца-е-мость $\OML/cmm/m/it/14.4 ^^V[] \OT1/cmr/m/n/14.4 = 1450\OML/cmm/m/it/14.4 ^^V[] \OMS/cmsy/m/n/14.4 ^^Y
  []
 
 
 
-[5] (c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.aux)
+[5]
+
+[6]
+
+[7]
+LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 310.
+ (C:\Users\Gleb\AppData\Local\Programs\MiKTeX\tex/latex/cyrillic\t2acmtt.fd
+File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+)
+LaTeX Font Info:    Font shape `T2A/cmtt/bx/n' in size <14.4> not available
+(Font)              Font shape `T2A/cmtt/m/n' tried instead on input line 310.
+
+Underfull \hbox (badness 10000) in paragraph at lines 321--322
+[]|\T2A/cmr/bx/n/14.4 Причина рас-
+ []
+
+
+Underfull \hbox (badness 1460) in paragraph at lines 323--323
+[]|\T2A/cmr/m/n/14.4 Аналитический (шаг
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 325--326
+[]|\T2A/cmr/m/n/14.4 Лишняя по-ло-са
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 327--328
+[]|\T2A/cmr/m/n/14.4 Округление
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 329--329
+[]|\T2A/cmr/m/n/14.4 Двумерный ме-тод
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 329--330
+[]|\T2A/cmr/m/n/14.4 Округление
+ []
+
+
+
+[8]
+Underfull \hbox (badness 10000) in paragraph at lines 366--367
+[]\T2A/cmr/bx/n/14.4 Метод сред-них пря-мо-уголь-ни-ков \T2A/cmr/m/n/14.4 (цен-тры яче-ек: $\OML/cmm/m/it/14.4 x[] \OMS/cmsy/m/n/14.4 2
+ []
+
+
+
+[9]
+Overfull \hbox (42.53177pt too wide) in paragraph at lines 405--414
+ [][] 
+ []
+
+
+
+[10]
+
+[11]
+Underfull \hbox (badness 10000) in paragraph at lines 469--469
+[]|\T2A/cmr/bx/n/14.4 Модель по-ля
+ []
+
+
+Underfull \hbox (badness 1769) in paragraph at lines 473--473
+[]|\T2A/cmr/m/n/14.4 По таб-ли-це ста-ли
+ []
+
+
+
+[12]
+
+[13]
+
+[14]
+
+[15]
+Underfull \hbox (badness 2913) in paragraph at lines 599--599
+[]|\T2A/cmr/bx/n/14.4 Модель / спо-соб
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 603--603
+[]|\T2A/cmr/m/n/14.4 Аналитика (неод-но-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 605--605
+[]|\T2A/cmr/m/n/14.4 Численный рас-чјт
+ []
+
+
+
+[16]
+<../graphics/fig1_field_distribution.png, id=125, 505.89pt x 361.35pt>
+File: ../graphics/fig1_field_distribution.png Graphic file (type png)
+<use ../graphics/fig1_field_distribution.png>
+Package pdftex.def Info: ../graphics/fig1_field_distribution.png  used on input line 659.
+(pdftex.def)             Requested size: 377.28296pt x 269.49004pt.
+
+
+[17]
+<../graphics/fig2_convergence.png, id=134, 758.835pt x 325.215pt>
+File: ../graphics/fig2_convergence.png Graphic file (type png)
+<use ../graphics/fig2_convergence.png>
+Package pdftex.def Info: ../graphics/fig2_convergence.png  used on input line 672.
+(pdftex.def)             Requested size: 474.02086pt x 203.15466pt.
+
+
+[18 <../graphics/fig1_field_distribution.png>]
+<../graphics/fig3_losses.png, id=142, 505.89pt x 325.215pt>
+File: ../graphics/fig3_losses.png Graphic file (type png)
+<use ../graphics/fig3_losses.png>
+Package pdftex.def Info: ../graphics/fig3_losses.png  used on input line 685.
+(pdftex.def)             Requested size: 377.28296pt x 242.54103pt.
+
+
+[19 <../graphics/fig2_convergence.png>]
+<../graphics/fig4_efficiency_balance.png, id=152, 758.835pt x 325.215pt>
+File: ../graphics/fig4_efficiency_balance.png Graphic file (type png)
+<use ../graphics/fig4_efficiency_balance.png>
+Package pdftex.def Info: ../graphics/fig4_efficiency_balance.png  used on input line 698.
+(pdftex.def)             Requested size: 474.02086pt x 203.15466pt.
+
+
+[20 <../graphics/fig3_losses.png>]
+
+[21 <../graphics/fig4_efficiency_balance.png>] (c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-09-02>
@@ -1166,17 +1294,17 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 34578 strings out of 468130
- 687918 string characters out of 5431117
- 1054735 words of memory out of 5000000
- 62669 multiletter control sequences out of 15000+600000
- 638734 words of font info for 80 fonts, out of 8000000 for 9000
+ 34699 strings out of 468130
+ 690753 string characters out of 5431117
+ 1057754 words of memory out of 5000000
+ 62743 multiletter control sequences out of 15000+600000
+ 641610 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 98i,15n,105p,633b,1079s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1000.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1440.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1440.pk><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.pdf (5 pages, 171231 bytes).
+ 98i,19n,105p,1372b,1199s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\latt1440.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1000.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1000.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1440.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk> <C:\Users\Gleb\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1440.pk><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Gleb/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
+Output written on c:\Users\Gleb\Documents\Labs\Math_analysis_labs\2_course\2_lab\report\out\main.pdf (21 pages, 569043 bytes).
 PDF statistics:
- 289 PDF objects out of 1000 (max. 8388607)
- 16 named destinations out of 1000 (max. 500000)
- 13 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 494 PDF objects out of 1000 (max. 8388607)
+ 54 named destinations out of 1000 (max. 500000)
+ 33 words of extra memory for PDF output out of 10000 (max. 10000000)
 
